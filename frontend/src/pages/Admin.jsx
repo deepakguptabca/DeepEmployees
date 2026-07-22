@@ -4,6 +4,7 @@ import MarkAttendance from "../components/attendance/MarkAttendance"
 import DeleteAttendance from "../components/attendance/DeleteAttendance"
 import UpdateAttendance from "../components/attendance/UpdateAttendance"
 import Report from "../components/attendance/Report"
+import Ai from '../components/Ai'
 
 const Admin = () => {
 
@@ -26,6 +27,8 @@ const Admin = () => {
         {activateTab === "report" && <Report/>}
       </div>
 
+      <Ai/>
+      
     </div>
   )
 }

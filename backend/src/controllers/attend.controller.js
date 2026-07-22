@@ -15,6 +15,11 @@ export const employees = async (req,res) =>{
   }
 }
 
+export const getEmployeesData = async () => {
+  const employeesList = await User.find({role : "employee"}).select("-password -__v");
+  return employeesList;
+};
+
 export const markAttendance = async (req, res) => {
   const { userId, status,notes,markedBy } = req.body;
 
